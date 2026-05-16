@@ -2,6 +2,10 @@
 
 A local React dashboard for exploring your YouTube Music listening history from Google Takeout. It runs in the browser with Vite, reads exported Takeout files from your local project folder, and does not send your history to any external API.
 
+## Preview
+
+![YouTube Music Takeout Dashboard preview](docs/assets/screencapture.png)
+
 ## Features
 
 - Parses YouTube Music watch history from Google Takeout HTML.
