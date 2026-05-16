@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+vendor/
+
+# Local environment
+.env
+.env.*
+
+# Google Takeout archives and extracted private data
+*.zip
+*.tgz
+*.tar
+*.tar.gz
+Takeout/
+Google Takeout/
+YouTube and YouTube Music/
+
+# Current Russian Google Takeout folder names used during local development.
+история/
+каналы/
+плейлисты/
+подписки/
+live chats/
+music (library and uploads)/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
